@@ -1,1640 +1,2026 @@
 {
+ "version": 1,
+ "hashAlgorithm": "adler32",
  "allFilesSize": 819919524,
+ "archives": {
+  "SAMP.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/SAMP.zip",
+   "size": 874168,
+   "extract": true
+  },
+  "TEXT.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/TEXT.zip",
+   "size": 412214,
+   "extract": true
+  },
+  "anim.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/anim.zip",
+   "size": 14097109,
+   "extract": true
+  },
+  "audio.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/audio.zip",
+   "size": 57979690,
+   "extract": true
+  },
+  "data.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/data.zip",
+   "size": 4890810,
+   "extract": true
+  },
+  "files.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/files.zip",
+   "size": 15618,
+   "extract": true
+  },
+  "fonts.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/fonts.zip",
+   "size": 2164699,
+   "extract": true
+  },
+  "models.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/models.zip",
+   "size": 40242,
+   "extract": true
+  },
+  "texdb.zip": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/texdb.zip",
+   "size": 261254805,
+   "extract": true
+  },
+  "gtasatelem.set": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/gtasatelem.set",
+   "size": 392,
+   "extract": false
+  },
+  "stream.ini": {
+   "url": "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B'fghh/stream.ini",
+   "size": 197,
+   "extract": false
+  }
+ },
  "files": [
   {
    "path": "gtasatelem.set",
    "size": 392,
-   "hash": 1967982785
+   "hash": 1967982785,
+   "archive": "gtasatelem.set"
   },
   {
    "path": "stream.ini",
    "size": 197,
-   "hash": 3764534824
+   "hash": 3764534824,
+   "archive": "stream.ini"
   },
   {
    "path": "audio/STREAMS/AA.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/AA.osw.idx",
    "size": 1522,
-   "hash": 4236944234
+   "hash": 4236944234,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/ADVERTS.osw",
    "size": 3516982,
-   "hash": 1404183753
+   "hash": 1404183753,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/ADVERTS.osw.idx",
    "size": 1591,
-   "hash": 4142706020
+   "hash": 4142706020,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/AMBIENCE.osw",
    "size": 22719112,
-   "hash": 3628926228
+   "hash": 3628926228,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/AMBIENCE.osw.idx",
    "size": 924,
-   "hash": 167120050
+   "hash": 167120050,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/AMBIENCE.osw.temp",
    "size": 10629733,
-   "hash": 1875008772
+   "hash": 1875008772,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/BEATS.osw",
    "size": 9415375,
-   "hash": 2590814711
+   "hash": 2590814711,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/BEATS.osw.idx",
    "size": 234,
-   "hash": 2784182708
+   "hash": 2784182708,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CH.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CH.osw.idx",
    "size": 2994,
-   "hash": 129393212
+   "hash": 129393212,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CO.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CO.osw.idx",
    "size": 3569,
-   "hash": 3389263720
+   "hash": 3389263720,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CR.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CR.osw.idx",
    "size": 3592,
-   "hash": 3620735667
+   "hash": 3620735667,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CUTSCENE.osw",
    "size": 301175,
-   "hash": 1224686194
+   "hash": 1224686194,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/CUTSCENE.osw.idx",
    "size": 3247,
-   "hash": 3338361421
+   "hash": 3338361421,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/DS.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/DS.osw.idx",
    "size": 4121,
-   "hash": 259364443
+   "hash": 259364443,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/HC.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/HC.osw.idx",
    "size": 2649,
-   "hash": 3018716183
+   "hash": 3018716183,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/MH.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/MH.osw.idx",
    "size": 3500,
-   "hash": 3417304797
+   "hash": 3417304797,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/MR.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/MR.osw.idx",
    "size": 3385,
-   "hash": 2566708836
+   "hash": 2566708836,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/NJ.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/NJ.osw.idx",
    "size": 2994,
-   "hash": 3525992818
+   "hash": 3525992818,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/RE.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/RE.osw.idx",
    "size": 3707,
-   "hash": 23862921
+   "hash": 23862921,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/RG.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/RG.osw.idx",
    "size": 3914,
-   "hash": 2099865898
+   "hash": 2099865898,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/TK.osw",
    "size": 15462,
-   "hash": 4119114765
+   "hash": 4119114765,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/STREAMS/TK.osw.idx",
    "size": 2327,
-   "hash": 1519563606
+   "hash": 1519563606,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/SFX/FEET.osw",
    "size": 138118,
-   "hash": 3888530208
+   "hash": 3888530208,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/SFX/FEET.osw.idx",
    "size": 1220,
-   "hash": 3573696019
+   "hash": 3573696019,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/SFX/GENRL.osw",
    "size": 9362373,
-   "hash": 3286483306
+   "hash": 3286483306,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/SFX/GENRL.osw.idx",
    "size": 20868,
-   "hash": 2842826529
+   "hash": 2842826529,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/SFX/PAIN_A.osw",
    "size": 3247335,
-   "hash": 155851401
+   "hash": 155851401,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/SFX/PAIN_A.osw.idx",
    "size": 12836,
-   "hash": 2918104974
+   "hash": 2918104974,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/AudioEventHistory.txt",
    "size": 114056,
-   "hash": 2973997443
+   "hash": 2973997443,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/BankLkup.dat",
    "size": 8520,
-   "hash": 2165835139
+   "hash": 2165835139,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/BankSlot.dat",
    "size": 216902,
-   "hash": 3792326893
+   "hash": 3792326893,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/EventVol.dat",
    "size": 45402,
-   "hash": 1996799948
+   "hash": 1996799948,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/PakFiles.dat",
    "size": 468,
-   "hash": 507917752
+   "hash": 507917752,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/SOUNDINF.DAT",
    "size": 746760,
-   "hash": 1673949790
+   "hash": 1673949790,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/StrmPaks.dat",
    "size": 272,
-   "hash": 1829965576
+   "hash": 1829965576,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/TRKHEAD.DAT",
    "size": 15506696,
-   "hash": 883896078
+   "hash": 883896078,
+   "archive": "audio.zip"
   },
   {
    "path": "audio/CONFIG/TrakLkup.dat",
    "size": 23064,
-   "hash": 655741918
+   "hash": 655741918,
+   "archive": "audio.zip"
   },
   {
    "path": "files/data/360Default1280x720.cfg",
    "size": 10702,
-   "hash": 2918948859
+   "hash": 2918948859,
+   "archive": "files.zip"
   },
   {
    "path": "files/data/360Default960x720.cfg",
    "size": 10689,
-   "hash": 3394477538
+   "hash": 3394477538,
+   "archive": "files.zip"
   },
   {
    "path": "files/data/TouchDefaultPhone3x2.cfg",
    "size": 10765,
-   "hash": 2491264483
+   "hash": 2491264483,
+   "archive": "files.zip"
   },
   {
    "path": "files/data/TouchDefaultPhoneWidescreen.cfg",
    "size": 10780,
-   "hash": 1132441420
+   "hash": 1132441420,
+   "archive": "files.zip"
   },
   {
    "path": "files/data/TouchDefaultTablet4x3.cfg",
    "size": 10782,
-   "hash": 2545595490
+   "hash": 2545595490,
+   "archive": "files.zip"
   },
   {
    "path": "files/data/TouchDefaultTabletWidescreen.cfg",
    "size": 10778,
-   "hash": 1387441499
+   "hash": 1387441499,
+   "archive": "files.zip"
   },
   {
    "path": "SAMP/SAMP.ide",
    "size": 89349,
-   "hash": 2717234537
+   "hash": 2717234537,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/TIMECYC.DAT",
    "size": 40037,
-   "hash": 3895753148
+   "hash": 3895753148,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/WEAPON.dat",
    "size": 11585,
-   "hash": 1900916083
+   "hash": 1900916083,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/favorites.json",
    "size": 50,
-   "hash": 1967066633
+   "hash": 1967066633,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/gta.dat",
    "size": 3789,
-   "hash": 1473282731
+   "hash": 1473282731,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/handling.cfg",
    "size": 64532,
-   "hash": 1799184524
+   "hash": 1799184524,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/main.scm",
    "size": 96997,
-   "hash": 1155693306
+   "hash": 1155693306,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/ped.ifp",
    "size": 1433248,
-   "hash": 2957964797
+   "hash": 2957964797,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/peds.ide",
    "size": 36369,
-   "hash": 2143381478
+   "hash": 2143381478,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/sampvoice.txt",
    "size": 899,
-   "hash": 3199155734
+   "hash": 3199155734,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/script.img",
    "size": 184320,
-   "hash": 1288575157
+   "hash": 1288575157,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/server.ini",
    "size": 157,
-   "hash": 3772460635
+   "hash": 3772460635,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/settings.ini",
    "size": 94,
-   "hash": 133046095
+   "hash": 133046095,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/settings.json",
    "size": 242,
-   "hash": 3795210542
+   "hash": 3795210542,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/tracks2.dat",
    "size": 1,
-   "hash": 3211313
+   "hash": 3211313,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/tracks4.dat",
    "size": 1,
-   "hash": 3211313
+   "hash": 3211313,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/vehicleAudioSettings.cfg",
    "size": 22642,
-   "hash": 1854590412
+   "hash": 1854590412,
+   "archive": "SAMP.zip"
   },
   {
    "path": "SAMP/vehicles.ide",
    "size": 21093,
-   "hash": 2795135445
+   "hash": 2795135445,
+   "archive": "SAMP.zip"
   },
   {
    "path": "models/effects.fxp",
    "size": 616708,
-   "hash": 4195537002
+   "hash": 4195537002,
+   "archive": "models.zip"
   },
   {
    "path": "models/coll/peds.col",
    "size": 21477,
-   "hash": 3480607055
+   "hash": 3480607055,
+   "archive": "models.zip"
   },
   {
    "path": "models/coll/vehicles.col",
    "size": 1096,
-   "hash": 193277686
+   "hash": 193277686,
+   "archive": "models.zip"
   },
   {
    "path": "models/coll/weapons.col",
    "size": 560,
-   "hash": 549301256
+   "hash": 549301256,
+   "archive": "models.zip"
   },
   {
    "path": "data/360Default1280x720.cfg",
    "size": 10898,
-   "hash": 851880713
+   "hash": 851880713,
+   "archive": "data.zip"
   },
   {
    "path": "data/360Default960x720.cfg",
    "size": 10888,
-   "hash": 1061398809
+   "hash": 1061398809,
+   "archive": "data.zip"
   },
   {
    "path": "data/ShopUVs.dat",
    "size": 30509,
-   "hash": 3774209496
+   "hash": 3774209496,
+   "archive": "data.zip"
   },
   {
    "path": "data/TouchDefaultPhone3x2.cfg",
    "size": 10912,
-   "hash": 612411579
+   "hash": 612411579,
+   "archive": "data.zip"
   },
   {
    "path": "data/TouchDefaultPhoneWidescreen.cfg",
    "size": 10924,
-   "hash": 3671632416
+   "hash": 3671632416,
+   "archive": "data.zip"
   },
   {
    "path": "data/TouchDefaultTablet4x3.cfg",
    "size": 10926,
-   "hash": 1845866282
+   "hash": 1845866282,
+   "archive": "data.zip"
   },
   {
    "path": "data/TouchDefaultTabletWidescreen.cfg",
    "size": 10923,
-   "hash": 3043993664
+   "hash": 3043993664,
+   "archive": "data.zip"
   },
   {
    "path": "data/animgrp.dat",
    "size": 3096,
-   "hash": 3128358158
+   "hash": 3128358158,
+   "archive": "data.zip"
   },
   {
    "path": "data/ar_stats.dat",
    "size": 3593,
-   "hash": 3426010845
+   "hash": 3426010845,
+   "archive": "data.zip"
   },
   {
    "path": "data/carcols.dat",
    "size": 15361,
-   "hash": 1944759018
+   "hash": 1944759018,
+   "archive": "data.zip"
   },
   {
    "path": "data/cargrp.dat",
    "size": 3909,
-   "hash": 1576317685
+   "hash": 1576317685,
+   "archive": "data.zip"
   },
   {
    "path": "data/carmods.dat",
    "size": 8763,
-   "hash": 3341094867
+   "hash": 3341094867,
+   "archive": "data.zip"
   },
   {
    "path": "data/cheatStrings.dat",
    "size": 4322,
-   "hash": 2666120021
+   "hash": 2666120021,
+   "archive": "data.zip"
   },
   {
    "path": "data/clothes.dat",
    "size": 5317,
-   "hash": 2517071145
+   "hash": 2517071145,
+   "archive": "data.zip"
   },
   {
    "path": "data/colorcycle.dat",
    "size": 13612,
-   "hash": 3650062273
+   "hash": 3650062273,
+   "archive": "data.zip"
   },
   {
    "path": "data/default.dat",
    "size": 577,
-   "hash": 1329440123
+   "hash": 1329440123,
+   "archive": "data.zip"
   },
   {
    "path": "data/default.ide",
    "size": 4679,
-   "hash": 2550927058
+   "hash": 2550927058,
+   "archive": "data.zip"
   },
   {
    "path": "data/fonts.dat",
    "size": 3576,
-   "hash": 3612992086
+   "hash": 3612992086,
+   "archive": "data.zip"
   },
   {
    "path": "data/furnitur.dat",
    "size": 16480,
-   "hash": 2327124811
+   "hash": 2327124811,
+   "archive": "data.zip"
   },
   {
    "path": "data/gridref.dat",
    "size": 1498,
-   "hash": 2741587483
+   "hash": 2741587483,
+   "archive": "data.zip"
   },
   {
    "path": "data/gta.dat",
    "size": 3776,
-   "hash": 3177676375
+   "hash": 3177676375,
+   "archive": "data.zip"
   },
   {
    "path": "data/gtasa_melee_config.dat",
    "size": 1157,
-   "hash": 967119139
+   "hash": 967119139,
+   "archive": "data.zip"
   },
   {
    "path": "data/gtasa_radarBlipSpriteFilenames.dat",
    "size": 2280,
-   "hash": 1140802888
+   "hash": 1140802888,
+   "archive": "data.zip"
   },
   {
    "path": "data/gtasa_trainTypeCarriages.dat",
    "size": 667,
-   "hash": 1064231157
+   "hash": 1064231157,
+   "archive": "data.zip"
   },
   {
    "path": "data/gtasa_vehicleAudioSettings.cfg",
    "size": 46721,
-   "hash": 866830854
+   "hash": 866830854,
+   "archive": "data.zip"
   },
   {
    "path": "data/gtasa_weapon_config.dat",
    "size": 10220,
-   "hash": 3544236003
+   "hash": 3544236003,
+   "archive": "data.zip"
   },
   {
    "path": "data/handling.cfg",
    "size": 64532,
-   "hash": 2502910096
+   "hash": 2502910096,
+   "archive": "data.zip"
   },
   {
    "path": "data/info.zon",
    "size": 28139,
-   "hash": 4178785235
+   "hash": 4178785235,
+   "archive": "data.zip"
   },
   {
    "path": "data/map.zon",
    "size": 436,
-   "hash": 657740952
+   "hash": 657740952,
+   "archive": "data.zip"
   },
   {
    "path": "data/melee.dat",
    "size": 6306,
-   "hash": 261426374
+   "hash": 261426374,
+   "archive": "data.zip"
   },
   {
    "path": "data/model_special_features.dat",
    "size": 503,
-   "hash": 1073195473
+   "hash": 1073195473,
+   "archive": "data.zip"
   },
   {
    "path": "data/object.dat",
    "size": 126118,
-   "hash": 2971568253
+   "hash": 2971568253,
+   "archive": "data.zip"
   },
   {
    "path": "data/ped.dat",
    "size": 1276,
-   "hash": 2130195239
+   "hash": 2130195239,
+   "archive": "data.zip"
   },
   {
    "path": "data/pedgrp.dat",
    "size": 5792,
-   "hash": 1526174662
+   "hash": 1526174662,
+   "archive": "data.zip"
   },
   {
    "path": "data/peds.ide",
    "size": 33401,
-   "hash": 3760275453
+   "hash": 3760275453,
+   "archive": "data.zip"
   },
   {
    "path": "data/pedstats.dat",
    "size": 3604,
-   "hash": 3062219409
+   "hash": 3062219409,
+   "archive": "data.zip"
   },
   {
    "path": "data/plants.dat",
    "size": 9887,
-   "hash": 906891884
+   "hash": 906891884,
+   "archive": "data.zip"
   },
   {
    "path": "data/popcycle.dat",
    "size": 127108,
-   "hash": 1363636551
+   "hash": 1363636551,
+   "archive": "data.zip"
   },
   {
    "path": "data/procobj.dat",
    "size": 10019,
-   "hash": 4135555829
+   "hash": 4135555829,
+   "archive": "data.zip"
   },
   {
    "path": "data/shopping.dat",
    "size": 46875,
-   "hash": 1169300037
+   "hash": 1169300037,
+   "archive": "data.zip"
   },
   {
    "path": "data/statdisp.dat",
    "size": 7292,
-   "hash": 540732456
+   "hash": 540732456,
+   "archive": "data.zip"
   },
   {
    "path": "data/surface.dat",
    "size": 576,
-   "hash": 1114796003
+   "hash": 1114796003,
+   "archive": "data.zip"
   },
   {
    "path": "data/surfaud.dat",
    "size": 6530,
-   "hash": 2102681102
+   "hash": 2102681102,
+   "archive": "data.zip"
   },
   {
    "path": "data/surfinfo.dat",
    "size": 28106,
-   "hash": 2532884411
+   "hash": 2532884411,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecyc.aaa",
    "size": 38453,
-   "hash": 3468401239
+   "hash": 3468401239,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecyc.bak",
    "size": 40347,
-   "hash": 4085076495
+   "hash": 4085076495,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecyc.dat",
    "size": 40037,
-   "hash": 3895753148
+   "hash": 3895753148,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecyc.two",
    "size": 40347,
-   "hash": 4085076495
+   "hash": 4085076495,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecyc1.aaa",
    "size": 38826,
-   "hash": 609086450
+   "hash": 609086450,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecyc1.dat",
    "size": 38826,
-   "hash": 609086450
+   "hash": 609086450,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecycp.dat",
    "size": 40520,
-   "hash": 1463025846
+   "hash": 1463025846,
+   "archive": "data.zip"
   },
   {
    "path": "data/timecycp1.dat",
    "size": 40520,
-   "hash": 1463025846
+   "hash": 1463025846,
+   "archive": "data.zip"
   },
   {
    "path": "data/txdcut.ide",
    "size": 478,
-   "hash": 3663372728
+   "hash": 3663372728,
+   "archive": "data.zip"
   },
   {
    "path": "data/vehicles.ide",
    "size": 21093,
-   "hash": 2795135445
+   "hash": 2795135445,
+   "archive": "data.zip"
   },
   {
    "path": "data/water.dat",
    "size": 70099,
-   "hash": 1156836656
+   "hash": 1156836656,
+   "archive": "data.zip"
   },
   {
    "path": "data/water1.dat",
    "size": 60063,
-   "hash": 3437580769
+   "hash": 3437580769,
+   "archive": "data.zip"
   },
   {
    "path": "data/weapon.dat",
    "size": 11602,
-   "hash": 1147842863
+   "hash": 1147842863,
+   "archive": "data.zip"
   },
   {
    "path": "data/paths/ROADBLOX.DAT",
    "size": 1304,
-   "hash": 1325771686
+   "hash": 1325771686,
+   "archive": "data.zip"
   },
   {
    "path": "data/paths/carrec.img",
    "size": 2357248,
-   "hash": 3387844143
+   "hash": 3387844143,
+   "archive": "data.zip"
   },
   {
    "path": "data/paths/gtasa_tracks_config.dat",
    "size": 132,
-   "hash": 3214814554
+   "hash": 3214814554,
+   "archive": "data.zip"
   },
   {
    "path": "data/paths/tracks.dat",
    "size": 25474,
-   "hash": 4118537323
+   "hash": 4118537323,
+   "archive": "data.zip"
   },
   {
    "path": "data/paths/tracks2.dat",
    "size": 1892,
-   "hash": 645026800
+   "hash": 645026800,
+   "archive": "data.zip"
   },
   {
    "path": "data/paths/tracks3.dat",
    "size": 8328,
-   "hash": 2315311536
+   "hash": 2315311536,
+   "archive": "data.zip"
   },
   {
    "path": "data/paths/tracks4.dat",
    "size": 18347,
-   "hash": 1595400657
+   "hash": 1595400657,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/Audiozon.ipl",
    "size": 10802,
-   "hash": 3383650842
+   "hash": 3383650842,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/cull.ipl",
    "size": 104318,
-   "hash": 2932079372
+   "hash": 2932079372,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/occlu.ipl",
    "size": 1012,
-   "hash": 2035989242
+   "hash": 2035989242,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/occluLA.ipl",
    "size": 35956,
-   "hash": 434399872
+   "hash": 434399872,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/occluint.ipl",
    "size": 2338,
-   "hash": 1998169503
+   "hash": 1998169503,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/occlusf.ipl",
    "size": 16114,
-   "hash": 119825665
+   "hash": 119825665,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/occluveg.ipl",
    "size": 17944,
-   "hash": 1370795151
+   "hash": 1370795151,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/paths.ipl",
    "size": 2658607,
-   "hash": 1496946184
+   "hash": 1496946184,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/paths2.ipl",
    "size": 2292241,
-   "hash": 3197478829
+   "hash": 3197478829,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/paths3.ipl",
    "size": 2428066,
-   "hash": 3812695590
+   "hash": 3812695590,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/paths4.ipl",
    "size": 253014,
-   "hash": 4036119776
+   "hash": 4036119776,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/paths5.ipl",
    "size": 457678,
-   "hash": 3652487602
+   "hash": 3652487602,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/tunnels.ipl",
    "size": 3230,
-   "hash": 2143511132
+   "hash": 2143511132,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFSe.ide",
    "size": 30227,
-   "hash": 4260086406
+   "hash": 4260086406,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFSe.ipl",
    "size": 53359,
-   "hash": 3354112979
+   "hash": 3354112979,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFe.ide",
    "size": 16224,
-   "hash": 3462023904
+   "hash": 3462023904,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFe.ipl",
    "size": 26707,
-   "hash": 809308381
+   "hash": 809308381,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFn.ide",
    "size": 11219,
-   "hash": 3680431797
+   "hash": 3680431797,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFn.ipl",
    "size": 26201,
-   "hash": 1433560226
+   "hash": 1433560226,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFs.ide",
    "size": 18948,
-   "hash": 4047458709
+   "hash": 4047458709,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFs.ipl",
    "size": 37969,
-   "hash": 2567952463
+   "hash": 2567952463,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFw.ide",
    "size": 16473,
-   "hash": 146479778
+   "hash": 146479778,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFw.ipl",
    "size": 29247,
-   "hash": 1200411350
+   "hash": 1200411350,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/SF/SFxref.ide",
    "size": 4631,
-   "hash": 3448453173
+   "hash": 3448453173,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/leveldes/leveldes.ide",
    "size": 360,
-   "hash": 3124979409
+   "hash": 3124979409,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/leveldes/leveldes.ipl",
    "size": 165,
-   "hash": 2202546392
+   "hash": 2202546392,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/leveldes/levelmap.ide",
    "size": 3194,
-   "hash": 3817176945
+   "hash": 3817176945,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/leveldes/levelmap.ipl",
    "size": 4675,
-   "hash": 18994100
+   "hash": 18994100,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/leveldes/levelxre.ide",
    "size": 9897,
-   "hash": 1758465620
+   "hash": 1758465620,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/leveldes/seabed.ide",
    "size": 12039,
-   "hash": 1740749064
+   "hash": 1740749064,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/leveldes/seabed.ipl",
    "size": 23342,
-   "hash": 2374311593
+   "hash": 2374311593,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/VegasN.ide",
    "size": 23715,
-   "hash": 3062736619
+   "hash": 3062736619,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/VegasS.ide",
    "size": 18656,
-   "hash": 1870410900
+   "hash": 1870410900,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/VegasW.ide",
    "size": 25456,
-   "hash": 3185845992
+   "hash": 3185845992,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/vegasE.ide",
    "size": 35542,
-   "hash": 3991986032
+   "hash": 3991986032,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/vegasE.ipl",
    "size": 61084,
-   "hash": 747477969
+   "hash": 747477969,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/vegasN.ipl",
    "size": 36651,
-   "hash": 1088895986
+   "hash": 1088895986,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/vegasS.ipl",
    "size": 30343,
-   "hash": 1478573315
+   "hash": 1478573315,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/vegasW.ipl",
    "size": 49867,
-   "hash": 1756453712
+   "hash": 1756453712,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/vegaxref.ide",
    "size": 5751,
-   "hash": 43948768
+   "hash": 43948768,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/vegas/vegaxref.ipl",
    "size": 3661,
-   "hash": 2665488155
+   "hash": 2665488155,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/generic/barriers.ide",
    "size": 1437,
-   "hash": 1054057802
+   "hash": 1054057802,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/generic/dynamic.ide",
    "size": 4611,
-   "hash": 1318453485
+   "hash": 1318453485,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/generic/dynamic2.ide",
    "size": 10510,
-   "hash": 3017312850
+   "hash": 3017312850,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/generic/multiobj.ide",
    "size": 5020,
-   "hash": 2460461577
+   "hash": 2460461577,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/generic/procobj.ide",
    "size": 4755,
-   "hash": 738491043
+   "hash": 738491043,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/generic/vegepart.ide",
    "size": 8062,
-   "hash": 3517526305
+   "hash": 3517526305,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int1.ide",
    "size": 2747,
-   "hash": 2640478303
+   "hash": 2640478303,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int1.ipl",
    "size": 21074,
-   "hash": 2902758932
+   "hash": 2902758932,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int2.ide",
    "size": 10941,
-   "hash": 1567413965
+   "hash": 1567413965,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int2.ipl",
    "size": 1683,
-   "hash": 2106016767
+   "hash": 2106016767,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int3.ide",
    "size": 3252,
-   "hash": 3064905474
+   "hash": 3064905474,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int3.ipl",
    "size": 2091,
-   "hash": 3080163949
+   "hash": 3080163949,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int4.ide",
    "size": 2323,
-   "hash": 2031782886
+   "hash": 2031782886,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int4.ipl",
    "size": 1185,
-   "hash": 1230432260
+   "hash": 1230432260,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int5.ide",
    "size": 4682,
-   "hash": 3895930967
+   "hash": 3895930967,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_int5.ipl",
    "size": 2988,
-   "hash": 3094295976
+   "hash": 3094295976,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_intb.ide",
    "size": 5459,
-   "hash": 1171007375
+   "hash": 1171007375,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/gen_intb.ipl",
    "size": 1626,
-   "hash": 1342520182
+   "hash": 1342520182,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_LA.ide",
    "size": 6004,
-   "hash": 3443374394
+   "hash": 3443374394,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_LA.ipl",
    "size": 1312,
-   "hash": 1765998904
+   "hash": 1765998904,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_SF.ide",
    "size": 1260,
-   "hash": 1164733614
+   "hash": 1164733614,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_SF.ipl",
    "size": 1334,
-   "hash": 270730578
+   "hash": 270730578,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_cont.ide",
    "size": 385,
-   "hash": 3020779137
+   "hash": 3020779137,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_cont.ipl",
    "size": 910,
-   "hash": 3306473619
+   "hash": 3306473619,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_veg.ide",
    "size": 4684,
-   "hash": 3799380681
+   "hash": 3799380681,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/int_veg.ipl",
    "size": 5299,
-   "hash": 3742510037
+   "hash": 3742510037,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/propext.ide",
    "size": 2340,
-   "hash": 1661111920
+   "hash": 1661111920,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/props.ide",
    "size": 26326,
-   "hash": 1158065739
+   "hash": 1158065739,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/props2.ide",
    "size": 21174,
-   "hash": 2105757091
+   "hash": 2105757091,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/savehous.ide",
    "size": 1724,
-   "hash": 4157473082
+   "hash": 4157473082,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/savehous.ipl",
    "size": 2959,
-   "hash": 3162911083
+   "hash": 3162911083,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/stadint.ide",
    "size": 2851,
-   "hash": 3539212370
+   "hash": 3539212370,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/interior/stadint.ipl",
    "size": 6299,
-   "hash": 1078069551
+   "hash": 1078069551,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAe.ide",
    "size": 12249,
-   "hash": 3041336551
+   "hash": 3041336551,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAe.ipl",
    "size": 27328,
-   "hash": 1588861947
+   "hash": 1588861947,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAe2.ide",
    "size": 21907,
-   "hash": 2297616208
+   "hash": 2297616208,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAe2.ipl",
    "size": 33651,
-   "hash": 2685951259
+   "hash": 2685951259,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAhills.ide",
    "size": 10601,
-   "hash": 2510688462
+   "hash": 2510688462,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAhills.ipl",
    "size": 34506,
-   "hash": 3940185926
+   "hash": 3940185926,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAn.ide",
    "size": 11107,
-   "hash": 925832064
+   "hash": 925832064,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAn.ipl",
    "size": 14264,
-   "hash": 3308893913
+   "hash": 3308893913,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAn2.ide",
    "size": 9565,
-   "hash": 1849710683
+   "hash": 1849710683,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAn2.ipl",
    "size": 13185,
-   "hash": 370326482
+   "hash": 370326482,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAs.ide",
    "size": 12575,
-   "hash": 800774545
+   "hash": 800774545,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAs.ipl",
    "size": 22414,
-   "hash": 1973704483
+   "hash": 1973704483,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAs2.ide",
    "size": 12364,
-   "hash": 1244901705
+   "hash": 1244901705,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAs2.ipl",
    "size": 38441,
-   "hash": 269353792
+   "hash": 269353792,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAw.ide",
    "size": 9412,
-   "hash": 3614726371
+   "hash": 3614726371,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAw.ipl",
    "size": 15105,
-   "hash": 18901451
+   "hash": 18901451,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAw2.ide",
    "size": 11060,
-   "hash": 7189293
+   "hash": 7189293,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAw2.ipl",
    "size": 18232,
-   "hash": 2553642614
+   "hash": 2553642614,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LAxref.ide",
    "size": 10477,
-   "hash": 1242681861
+   "hash": 1242681861,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LaWn.ide",
    "size": 13092,
-   "hash": 3723271962
+   "hash": 3723271962,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/LA/LaWn.ipl",
    "size": 24330,
-   "hash": 4172854151
+   "hash": 4172854151,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countn2.ide",
    "size": 35439,
-   "hash": 1710841351
+   "hash": 1710841351,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countn2.ipl",
    "size": 41665,
-   "hash": 741646668
+   "hash": 741646668,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countryN.ide",
    "size": 11308,
-   "hash": 4257404778
+   "hash": 4257404778,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countryN.ipl",
    "size": 14407,
-   "hash": 390786869
+   "hash": 390786869,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countryS.ide",
    "size": 18450,
-   "hash": 42045949
+   "hash": 42045949,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countryS.ipl",
    "size": 33835,
-   "hash": 310069503
+   "hash": 310069503,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countryW.ide",
    "size": 19704,
-   "hash": 3197644260
+   "hash": 3197644260,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countrye.ide",
    "size": 34529,
-   "hash": 5918316
+   "hash": 5918316,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countrye.ipl",
    "size": 49301,
-   "hash": 1712572113
+   "hash": 1712572113,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/countryw.ipl",
    "size": 35057,
-   "hash": 3735759600
+   "hash": 3735759600,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/country/counxref.ide",
    "size": 8494,
-   "hash": 1719180482
+   "hash": 1719180482,
+   "archive": "data.zip"
   },
   {
    "path": "data/maps/veh_mods/veh_mods.ide",
    "size": 7323,
-   "hash": 2544542683
+   "hash": 2544542683,
+   "archive": "data.zip"
   },
   {
    "path": "data/script/mainV1.scm",
    "size": 3169778,
-   "hash": 2122045436
+   "hash": 2122045436,
+   "archive": "data.zip"
   },
   {
    "path": "data/script/scriptv1.img",
    "size": 561152,
-   "hash": 325747224
+   "hash": 325747224,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/PedEvent.txt",
    "size": 1298,
-   "hash": 3146074557
+   "hash": 3146074557,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/Cop.ped",
    "size": 4908,
-   "hash": 3809901350
+   "hash": 3809901350,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/Fireman.ped",
    "size": 4435,
-   "hash": 1632248752
+   "hash": 1632248752,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/GangMbr.ped",
    "size": 6194,
-   "hash": 686907855
+   "hash": 686907855,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/Indoors.ped",
    "size": 2809,
-   "hash": 2762473151
+   "hash": 2762473151,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/MISSION.grp",
    "size": 2758,
-   "hash": 3729913085
+   "hash": 3729913085,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/RANDOM.grp",
    "size": 4623,
-   "hash": 3079031265
+   "hash": 3079031265,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/RANDOM.ped",
    "size": 4142,
-   "hash": 2344547064
+   "hash": 2344547064,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/RANDOM2.grp",
    "size": 4623,
-   "hash": 1561610729
+   "hash": 1561610729,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/R_Norm.ped",
    "size": 6450,
-   "hash": 3282737248
+   "hash": 3282737248,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/R_Tough.ped",
    "size": 6378,
-   "hash": 1791592991
+   "hash": 1791592991,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/R_Weak.ped",
    "size": 6289,
-   "hash": 3918494099
+   "hash": 3918494099,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/m_empty.ped",
    "size": 982,
-   "hash": 2261627755
+   "hash": 2261627755,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/m_norm.ped",
    "size": 4142,
-   "hash": 2344547064
+   "hash": 2344547064,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/m_plyr.ped",
    "size": 2000,
-   "hash": 4142820251
+   "hash": 4142820251,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/m_steal.ped",
    "size": 3663,
-   "hash": 3089406548
+   "hash": 3089406548,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/m_tough.ped",
    "size": 3980,
-   "hash": 2265633763
+   "hash": 2265633763,
+   "archive": "data.zip"
   },
   {
    "path": "data/Decision/Allowed/m_weak.ped",
    "size": 4062,
-   "hash": 2789663796
+   "hash": 2789663796,
+   "archive": "data.zip"
   },
   {
    "path": "texdb/SAMPCOL.img",
    "size": 4253696,
-   "hash": 2150101606
+   "hash": 2150101606,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta3.img",
    "size": 283521024,
-   "hash": 3144157247
+   "hash": 3144157247,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta_int.img",
    "size": 44836864,
-   "hash": 44654427
+   "hash": 44654427,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/player.img",
    "size": 16412672,
-   "hash": 596689104
+   "hash": 596689104,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/samp.img",
    "size": 36902912,
-   "hash": 1075567506
+   "hash": 1075567506,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta_int/gta_int.etc.dat",
    "size": 21742444,
-   "hash": 3148386847
+   "hash": 3148386847,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta_int/gta_int.etc.tmb",
    "size": 663408,
-   "hash": 2620992036
+   "hash": 2620992036,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta_int/gta_int.etc.toc",
    "size": 10132,
-   "hash": 229635165
+   "hash": 229635165,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta_int/gta_int.txt",
    "size": 174099,
-   "hash": 4286636608
+   "hash": 4286636608,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta_int/gta_int.unc.tmb",
    "size": 663408,
-   "hash": 2620992036
+   "hash": 2620992036,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/playerhi/playerhi.pvr.dat",
    "size": 27658902,
-   "hash": 2390729073
+   "hash": 2390729073,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/playerhi/playerhi.pvr.tmb",
    "size": 6940,
-   "hash": 3692540543
+   "hash": 3692540543,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/playerhi/playerhi.pvr.toc",
    "size": 1580,
-   "hash": 2682752669
+   "hash": 2682752669,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/playerhi/playerhi.txt",
    "size": 28087,
-   "hash": 2641497376
+   "hash": 2641497376,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta3/gta3.etc.dat",
    "size": 185725552,
-   "hash": 1795594756
+   "hash": 1795594756,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta3/gta3.etc.tmb",
    "size": 575452,
-   "hash": 3917184011
+   "hash": 3917184011,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta3/gta3.etc.toc",
    "size": 49784,
-   "hash": 920965522
+   "hash": 920965522,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta3/gta3.txt",
    "size": 792665,
-   "hash": 512358896
+   "hash": 512358896,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/gta3/gta3.unc.tmb",
    "size": 1457212,
-   "hash": 2706588150
+   "hash": 2706588150,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/menu/menu.etc.dat",
    "size": 6472908,
-   "hash": 2654376108
+   "hash": 2654376108,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/menu/menu.etc.tmb",
    "size": 992,
-   "hash": 655647110
+   "hash": 655647110,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/menu/menu.etc.toc",
    "size": 176,
-   "hash": 2830911689
+   "hash": 2830911689,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/menu/menu.txt",
    "size": 3147,
-   "hash": 1795353902
+   "hash": 1795353902,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/menu/menu.unc.tmb",
    "size": 992,
-   "hash": 655647110
+   "hash": 655647110,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/txd/txd.etc.dat",
    "size": 9422056,
-   "hash": 3219444583
+   "hash": 3219444583,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/txd/txd.etc.tmb",
    "size": 49460,
-   "hash": 1095864377
+   "hash": 1095864377,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/txd/txd.etc.toc",
    "size": 2376,
-   "hash": 669413182
+   "hash": 669413182,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/txd/txd.txt",
    "size": 43193,
-   "hash": 1412599225
+   "hash": 1412599225,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/txd/txd.unc.tmb",
    "size": 59636,
-   "hash": 3406402171
+   "hash": 3406402171,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/mobile/mobile.etc.dat",
    "size": 8712314,
-   "hash": 621331974
+   "hash": 621331974,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/mobile/mobile.etc.tmb",
    "size": 3940,
-   "hash": 808789172
+   "hash": 808789172,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/mobile/mobile.etc.toc",
    "size": 792,
-   "hash": 1677518951
+   "hash": 1677518951,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/mobile/mobile.txt",
    "size": 14502,
-   "hash": 2738487038
+   "hash": 2738487038,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/mobile/mobile.unc.tmb",
    "size": 3940,
-   "hash": 808789172
+   "hash": 808789172,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/player/player.pvr.dat",
    "size": 6569414,
-   "hash": 1852464878
+   "hash": 1852464878,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/player/player.pvr.tmb",
    "size": 6940,
-   "hash": 676965088
+   "hash": 676965088,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/player/player.pvr.toc",
    "size": 1580,
-   "hash": 2932555212
+   "hash": 2932555212,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/player/player.txt",
    "size": 27810,
-   "hash": 2460800028
+   "hash": 2460800028,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/samp/samp.etc.dat",
    "size": 33279656,
-   "hash": 2960265165
+   "hash": 2960265165,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/samp/samp.etc.tmb",
    "size": 21376,
-   "hash": 790577122
+   "hash": 790577122,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/samp/samp.etc.toc",
    "size": 6176,
-   "hash": 2096819636
+   "hash": 2096819636,
+   "archive": "texdb.zip"
   },
   {
    "path": "texdb/samp/samp.txt",
    "size": 89582,
-   "hash": 708231406
+   "hash": 708231406,
+   "archive": "texdb.zip"
   },
   {
    "path": "anim/anim.img",
    "size": 10942464,
-   "hash": 3358307926
+   "hash": 3358307926,
+   "archive": "anim.zip"
   },
   {
    "path": "anim/cuts.img",
    "size": 16029696,
-   "hash": 3925281050
+   "hash": 3925281050,
+   "archive": "anim.zip"
   },
   {
    "path": "anim/ped.ifp",
    "size": 1433248,
-   "hash": 2957964797
+   "hash": 2957964797,
+   "archive": "anim.zip"
   },
   {
    "path": "fonts/arial.ttf",
    "size": 367112,
-   "hash": 3311468482
+   "hash": 3311468482,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/arial_bold.ttf",
    "size": 352224,
-   "hash": 1041325953
+   "hash": 1041325953,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/georgia.ttf",
    "size": 219712,
-   "hash": 820098993
+   "hash": 820098993,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/gtaweap3.ttf",
    "size": 104004,
-   "hash": 2358647525
+   "hash": 2358647525,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/impact.ttf",
    "size": 206784,
-   "hash": 1472245449
+   "hash": 1472245449,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/palatino_linotype.ttf",
    "size": 489884,
-   "hash": 1975372749
+   "hash": 1975372749,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/quartz_ms.ttf",
    "size": 51032,
-   "hash": 1746466833
+   "hash": 1746466833,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/segoe_print.ttf",
    "size": 172448,
-   "hash": 3099023015
+   "hash": 3099023015,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/segoe_script.ttf",
    "size": 620204,
-   "hash": 368997331
+   "hash": 368997331,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/tahoma.ttf",
    "size": 939280,
-   "hash": 1070615828
+   "hash": 1070615828,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/webdings.ttf",
    "size": 120560,
-   "hash": 639837560
+   "hash": 639837560,
+   "archive": "fonts.zip"
   },
   {
    "path": "fonts/wingding.ttf",
    "size": 82180,
-   "hash": 1781547972
+   "hash": 1781547972,
+   "archive": "fonts.zip"
   },
   {
    "path": "TEXT/AMERICAN.GXT",
    "size": 1339196,
-   "hash": 1595431714
+   "hash": 1595431714,
+   "archive": "TEXT.zip"
   }
  ]
 }
