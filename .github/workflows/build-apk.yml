@@ -44,6 +44,30 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           packages: platform-tools
+      - name: Fix duplicate BASS native library packaging
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          candidates = [Path("app/build.gradle"), Path("app/build.gradle.kts")]
+          target = next((p for p in candidates if p.is_file()), None)
+          if target is None:
+              raise SystemExit("Could not find app/build.gradle or app/build.gradle.kts")
+          source = target.read_text()
+          if target.suffix == ".kts":
+              addition = '    packaging {\n        jniLibs {\n            pickFirsts += setOf("**/libbass.so")\n        }\n    }\n'
+          else:
+              addition = "    packagingOptions {\n        jniLibs {\n            pickFirsts += ['**/libbass.so']\n        }\n    }\n"
+          if "**/libbass.so" not in source:
+              match = re.search(r"(?m)^android\\s*\\{", source)
+              if not match:
+                  raise SystemExit(f"No android {{}} block found in {target}")
+              source = source[:match.end()] + "\\n" + addition + source[match.end():]
+              target.write_text(source)
+          print(f"Configured duplicate BASS library handling in {target}")
+          PY
       - name: Build debug APK
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: ./gradlew --no-daemon assembleDebug
