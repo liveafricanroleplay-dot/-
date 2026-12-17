@@ -68,6 +68,15 @@ jobs:
               target.write_text(source)
           print(f"Configured duplicate BASS library handling in {target}")
           PY
+      - name: Remove duplicate BASS jniLibs copy (keep CMake build output)
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        shell: bash
+        run: |
+          echo "BASS copies before cleanup:"
+          find app/src/main/jniLibs -type f -name 'libbass.so' -print 2>/dev/null || true
+          find app/src/main/jniLibs -type f -name 'libbass.so' -delete 2>/dev/null || true
+          echo "Remaining BASS copies (CMake output is generated during build):"
+          find app -type f -name 'libbass.so' -print || true
       - name: Build debug APK
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: ./gradlew --no-daemon assembleDebug
