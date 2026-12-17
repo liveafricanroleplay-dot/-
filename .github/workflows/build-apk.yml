@@ -1,0 +1,64 @@
+name: Build AFRO CITY RP APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download exact launcher release ZIP
+        run: |
+          curl -fL --retry 3 \
+            "https://github.com/liveafricanroleplay-dot/-/releases/download/V%2B%27fghh/AFRO_CITY_RP_launcher_updated.zip" \
+            -o launcher.zip
+          echo "Downloaded archive:"
+          ls -lh launcher.zip
+          unzip -q launcher.zip -d source
+      - name: Locate Android Gradle project
+        id: locate
+        shell: bash
+        run: |
+          GRADLEW="$(find "$GITHUB_WORKSPACE/source" -type f -name gradlew -print -quit)"
+          if [ -z "$GRADLEW" ]; then
+            echo "No Gradle wrapper (gradlew) was found in the supplied ZIP."
+            echo "Top-level archive contents:"
+            find "$GITHUB_WORKSPACE/source" -maxdepth 3 -type f | head -200
+            exit 1
+          fi
+          PROJECT_DIR="$(dirname "$GRADLEW")"
+          echo "project_dir=$PROJECT_DIR" >> "$GITHUB_OUTPUT"
+          chmod +x "$GRADLEW"
+          echo "Using Android project: $PROJECT_DIR"
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Build debug APK
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        run: ./gradlew --no-daemon assembleDebug
+      - name: Collect APK
+        shell: bash
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/output"
+          find "$GITHUB_WORKSPACE/source" -type f -path '*/build/outputs/apk/*/*.apk' -exec cp {} "$GITHUB_WORKSPACE/output/" \;
+          if [ -z "$(find "$GITHUB_WORKSPACE/output" -name '*.apk' -print -quit)" ]; then
+            echo "Gradle completed but no APK was produced."
+            exit 1
+          fi
+          ls -lh "$GITHUB_WORKSPACE/output"
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AFRO-CITY-RP-APK
+          path: output/*.apk
+          if-no-files-found: error
+          retention-days: 30
